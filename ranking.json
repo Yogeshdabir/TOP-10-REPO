@@ -1,0 +1,104 @@
+{
+  "queried_at_utc": "2026-12-11T20:55:03.893494+00:00",
+  "repositories": [
+    {
+      "rank": 1,
+      "full_name": "codecrafters-io/build-your-own-x",
+      "stars": 568713,
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "default_branch": "master",
+      "status": "verified",
+      "file": "01-codecrafters-io--build-your-own-x.zip",
+      "bytes": 31338
+    },
+    {
+      "rank": 2,
+      "full_name": "sindresorhus/awesome",
+      "stars": 551119,
+      "url": "https://github.com/sindresorhus/awesome",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "02-sindresorhus--awesome.zip",
+      "bytes": 174491
+    },
+    {
+      "rank": 3,
+      "full_name": "public-apis/public-apis",
+      "stars": 504329,
+      "url": "https://github.com/public-apis/public-apis",
+      "default_branch": "master",
+      "status": "verified",
+      "file": "03-public-apis--public-apis.zip",
+      "bytes": 17269
+    },
+    {
+      "rank": 4,
+      "full_name": "morluto/rea",
+      "stars": 496588,
+      "url": "https://github.com/morluto/rea",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "04-morluto--rea.zip",
+      "bytes": 45636607
+    },
+    {
+      "rank": 5,
+      "full_name": "freeCodeCamp/freeCodeCamp",
+      "stars": 460186,
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "05-freeCodeCamp--freeCodeCamp.zip",
+      "bytes": 45013629
+    },
+    {
+      "rank": 6,
+      "full_name": "EbookFoundation/free-programming-books",
+      "stars": 403641,
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "06-EbookFoundation--free-programming-books.zip",
+      "bytes": 844832
+    },
+    {
+      "rank": 7,
+      "full_name": "openclaw/openclaw",
+      "stars": 396014,
+      "url": "https://github.com/openclaw/openclaw",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "07-openclaw--openclaw.zip",
+      "bytes": 281297904
+    },
+    {
+      "rank": 8,
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380053,
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "default_branch": "master",
+      "status": "verified",
+      "file": "08-donnemartin--system-design-primer.zip",
+      "bytes": 12543557
+    },
+    {
+      "rank": 9,
+      "full_name": "nilbuild/developer-roadmap",
+      "stars": 373703,
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "default_branch": "master",
+      "status": "verified",
+      "archive_included": false
+    },
+    {
+      "rank": 10,
+      "full_name": "jwasham/coding-interview-university",
+      "stars": 365648,
+      "url": "https://github.com/jwasham/coding-interview-university",
+      "default_branch": "main",
+      "status": "verified",
+      "file": "10-jwasham--coding-interview-university.zip",
+      "bytes": 3017340
+    }
+  ]
+}
