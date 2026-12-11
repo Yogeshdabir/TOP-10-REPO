@@ -1,5 +1,5 @@
 {
-  "queried_at_utc": "2026-12-11T20:55:03.893494+00:00",
+  "queried_at_utc": "2026-12-11T21:33:04Z",
   "repositories": [
     {
       "rank": 1,
@@ -11,7 +11,7 @@
     {
       "rank": 2,
       "full_name": "sindresorhus/awesome",
-      "stars": 551119,
+      "stars": 551132,
       "url": "https://github.com/sindresorhus/awesome",
       "default_branch": "main"
     },
@@ -25,21 +25,21 @@
     {
       "rank": 4,
       "full_name": "morluto/rea",
-      "stars": 496588,
+      "stars": 496601,
       "url": "https://github.com/morluto/rea",
       "default_branch": "main"
     },
     {
       "rank": 5,
       "full_name": "freeCodeCamp/freeCodeCamp",
-      "stars": 460186,
+      "stars": 460184,
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "default_branch": "main"
     },
     {
       "rank": 6,
       "full_name": "EbookFoundation/free-programming-books",
-      "stars": 403641,
+      "stars": 403640,
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "default_branch": "main"
     },
@@ -60,7 +60,7 @@
     {
       "rank": 9,
       "full_name": "nilbuild/developer-roadmap",
-      "stars": 373703,
+      "stars": 373702,
       "url": "https://github.com/nilbuild/developer-roadmap",
       "default_branch": "master"
     },
